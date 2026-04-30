@@ -1,4 +1,4 @@
-# Talai — Africa's AI Talent Platform
+# Talai - Africa's AI Talent Platform
 
 Connecting Africa's AI and data professionals with quality opportunities across the continent.
 Regional mobility. Dignified work.
